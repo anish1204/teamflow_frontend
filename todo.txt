@@ -1,0 +1,5 @@
+1. Create UI 
+2. Add Login Functionality (AUTH 0)
+3. All API Integrations
+(At least one chat is necessary)
+4. AI Integrations
