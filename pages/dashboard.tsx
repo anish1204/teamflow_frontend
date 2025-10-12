@@ -51,7 +51,7 @@ const Dashboard = () => {
         <section className='min-h-[100vh] bg-blue-950'>
             <div className='flex w-full'>
                 <div className='lg:w-[20%] bg-white'>
-                    <Sidebar setId={setId} data={user}  />
+                    <Sidebar setId={setId} data={user} />
                 </div>
                 <div className='w-full lg:w-[80%]'>
                     <ChatBoard id={id} />

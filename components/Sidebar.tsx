@@ -15,17 +15,14 @@ type User = {
 }
 
 interface SideBarProps {
-    data: User
+    setId:any,
+    data: any
 }
 const Sidebar: React.FC<SideBarProps> = ({ setId, data }) => {
 
     const [friendData, setFriendData] = useState([])
     const [modal, setModal] = useState(false);
     const [newFriend, setNewFriend] = useState('')
-
-
-
-
     useEffect(() => {
         const fetchAllFriends = async () => {
             const token = localStorage.getItem("AuthToken")
@@ -47,9 +44,11 @@ const Sidebar: React.FC<SideBarProps> = ({ setId, data }) => {
             const response = await axios.post(`http://127.0.0.1:8000/auth/friend/add/${newFriend}`, {
 
             },
-                {headers: {
-                Authorization: `Bearer ${token}`,
-            }},);
+                {
+                    headers: {
+                        Authorization: `Bearer ${token}`,
+                    }
+                },);
             console.log('Friend added:', response.data);
             setModal(false);
         }
@@ -117,7 +116,7 @@ const Sidebar: React.FC<SideBarProps> = ({ setId, data }) => {
                 <FontAwesomeIcon icon={faPlus} />
             </div>
             {friendData &&
-                friendData?.map((item, index) => (
+                friendData?.map((item: any, index: any) => (
                     <div className='lg:px-[0.4vw] lg:mt-[1vw]' key={index} onClick={() => { setId(item.id) }}>
                         <ChatCard data={item} />
                     </div>

@@ -18,8 +18,6 @@ const index = () => {
   ]
 
 
-
-
   return (
     <div className='min-h-[100vh]  max-lg:px-[2rem] h-[100vh] bg-[#FFFFFF] flex justify-center items-center'>
       <div className='lg:w-[50%] flex flex-col justify-center items-center h-full'>
